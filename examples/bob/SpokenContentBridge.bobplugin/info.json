@@ -1,0 +1,59 @@
+{
+  "identifier": "dev.spokencontent.bridge.bob-example",
+  "version": "0.1.0",
+  "category": "tts",
+  "name": "Spoken Content Bridge (Bob Example)",
+  "summary": "Example Bob plugin that routes pronunciation to macOS Spoken Content.",
+  "icon": "",
+  "author": "Open Source Example",
+  "homepage": "https://github.com/bozliu/macos-spoken-content-bridge",
+  "appcast": "",
+  "minBobVersion": "0.5.0",
+  "options": [
+    {
+      "identifier": "autodiscoverhelper",
+      "title": "Auto Discover Helper",
+      "description": "Keep this as true unless you are debugging the local bridge.",
+      "type": "menu",
+      "defaultValue": "true",
+      "menuValues": [
+        {
+          "title": "true",
+          "value": "true"
+        },
+        {
+          "title": "false",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "identifier": "preferredvoice.en.us",
+      "title": "English Voice ID (Ignored In System Mode)",
+      "description": "Kept only for compatibility. Spoken Content mode follows macOS system voices.",
+      "type": "text",
+      "defaultValue": ""
+    },
+    {
+      "identifier": "preferredvoice.zh.cn",
+      "title": "Chinese Voice ID (Ignored In System Mode)",
+      "description": "Kept only for compatibility. Spoken Content mode follows macOS system voices.",
+      "type": "text",
+      "defaultValue": ""
+    },
+    {
+      "identifier": "rate.en.us",
+      "title": "English Rate (Ignored In System Mode)",
+      "description": "System voice speed is controlled by macOS Spoken Content settings or defaults write.",
+      "type": "text",
+      "defaultValue": "1.0"
+    },
+    {
+      "identifier": "rate.zh.cn",
+      "title": "Chinese Rate (Ignored In System Mode)",
+      "description": "System voice speed is controlled by macOS Spoken Content settings or defaults write.",
+      "type": "text",
+      "defaultValue": "1.0"
+    }
+  ]
+}
